@@ -1,0 +1,111 @@
+Welcome to the docx2html5-responsive-converter wiki!
+# Welcome to the docx2html5-responsive-converter Wiki!
+
+Welcome to the official wiki for **docx2html5-responsive-converter**. This software converts Microsoft DOCX files into clean, responsive HTML5 documents using LibreOffice CLI and custom Python scripts.
+
+## Repository Overview
+
+The **docx2html5-responsive-converter** project provides a streamlined solution for converting DOCX documents into modern HTML5 pages. The conversion process is divided into two main stages:
+
+1. **DOCX to XHTML Conversion:**  
+   The tool uses LibreOffice's command-line interface (CLI) to convert DOCX files into XHTML format.
+
+2. **HTML Post-Processing and Optimization:**  
+   Custom Python scripts (utilizing libraries such as lxml) then process the XHTML output to:
+   - Clean up and optimize the HTML.
+   - Inject responsive meta tags and Bootstrap CSS.
+   - Ensure images and other media elements are optimized for responsiveness.
+   - Extract alternative text from `<wp:docPr>` elements for accessibility.
+
+The code is modular and organized by functionality, making it easy to customize or extend for your specific needs.
+
+## Features
+
+- **Automated Conversion:**  
+  Converts DOCX files to XHTML using LibreOffice CLI.
+
+- **Responsive HTML Output:**  
+  Processes and optimizes the XHTML into responsive HTML5, ready for modern web browsers.
+
+- **Alt Text Extraction:**  
+  Automatically extracts and maps alt text for images from DOCX files to enhance accessibility.
+
+- **Batch Conversion Support:**  
+  (Optional) Process multiple DOCX files at once using the provided batch conversion functionality.
+
+- **Customizable Templates:**  
+  Easily modify the HTML template, CSS styles, and meta tags used during post-processing.
+
+## Getting Started
+
+### Prerequisites
+
+Before using the converter, ensure you have the following installed:
+
+- **LibreOffice:**  
+  Ensure LibreOffice is installed and that its CLI tool (`soffice.exe` on Windows) is accessible.
+
+- **Python 3.8 or Above:**  
+  Download and install Python from the [official Python website](https://www.python.org/).
+
+- **Required Python Libraries:**  
+  Install the necessary Python libraries by running:
+
+  bash
+  pip install -r requirements.txt
+Installation
+Clone the Repository:
+
+  bash
+
+  git clone https://github.com/reddyapuru/docx2html5-responsive-converter.git
+Navigate to the Repository Directory:
+
+  bash
+  cd docx2html5-responsive-converter
+Usage
+Single File Conversion
+To convert a single DOCX file, run the conversion script:
+
+  bash
+  python libre-docx2html5.py
+Follow the on-screen instructions and enter the full path to your DOCX file when prompted. The script will output a responsive HTML file based on your input.
+
+Batch Conversion
+For converting multiple DOCX files at once, use the batch conversion function. This function processes all DOCX files in a specified input folder (excluding temporary files like those starting with ~$) and saves the converted HTML files in a designated output folder.
+
+Example usage in a Python script:
+
+  python
+
+  input_folder = "path/to/your/docx_files"
+  output_folder = "path/to/save/html_files"
+
+  batch_results = convert_docx_to_html_batch(input_folder, output_folder)
+  for docx_file, message in batch_results.items():
+    print(f"{docx_file}: {message}")
+Customization and Configuration
+HTML Template:
+Modify the optimize_html function to change the injected meta tags, Bootstrap CSS, and custom styles.
+
+Alt Text Mapping:
+Adjust the logic in the extract_alt_text_from_docx function if your DOCX files have custom attributes or structure for image descriptions.
+
+Batch Processing Filters:
+The batch conversion code automatically excludes temporary files (e.g., those starting with ~$). You can further customize the filtering logic as needed.
+
+Contributing
+Contributions are welcome! If you have bug fixes, feature suggestions, or improvements:
+
+Fork the repository.
+Make your changes.
+Submit a pull request.
+Please adhere to the coding style and include relevant tests with your contributions.
+
+License
+This project is licensed under the GPL-3.0 License. You are free to use, modify, and distribute the software under the terms of this license.
+
+Contact
+For questions, suggestions, or support, please open an issue in the repository or refer to the contact details provided in the repository’s README.
+
+Happy Converting!
