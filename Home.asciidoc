@@ -102,6 +102,34 @@ Make your changes.
 Submit a pull request.
 Please adhere to the coding style and include relevant tests with your contributions.
 
+# Deployment on Koyeb
+
+Our **DOCX to Responsive HTML Converter** is deployed on [Koyeb](https://www.koyeb.com), leveraging their robust and scalable cloud platform to provide fast and secure conversions. Here are the details of our deployment:
+
+## Live Instance
+- **Access URL:** https://stormy-kirsteni-latest2all-b166eaa4.koyeb.app/
+  - This URL serves as the public endpoint where users can upload their DOCX files for conversion.
+
+## Technology Stack
+- **Backend:**  
+  The application is built using Flask on Python 3.9 and employs a production-ready Docker container.
+- **Conversion Engine:**  
+  We use LibreOffice in headless mode to convert DOCX files into responsive HTML, with additional processing (including image extraction and HTML optimization) performed by our custom scripts.
+- **Containerization:**  
+  The app is containerized using Docker, ensuring consistent behavior across different environments.
+- **Continuous Deployment:**  
+  Our source code is hosted on GitHub at [reddyapuru/docx2html5-responsive-converter](https://github.com/reddyapuru/docx2html5-responsive-converter), and Koyeb’s seamless integration with GitHub triggers automatic builds and deployments.
+
+## Key Features of the Deployment
+- **Responsive Output:**  
+  The final output is a fully responsive HTML file (packaged in a ZIP along with images) that looks great on any device.
+- **Privacy-First:**  
+  All uploaded files and converted packages are automatically deleted after 10 minutes, ensuring your data remains secure and confidential.
+- **Scalable Infrastructure:**  
+  Hosted on Koyeb’s free instance, the deployment can easily be scaled as needed, benefiting from Koyeb’s global infrastructure.
+
+This deployment strategy ensures that our tool remains fast, reliable, and secure, providing a seamless conversion experience for users while maintaining the highest standards of privacy.
+
 License
 This project is licensed under the GPL-3.0 License. You are free to use, modify, and distribute the software under the terms of this license.
 
@@ -109,3 +137,26 @@ Contact
 For questions, suggestions, or support, please open an issue in the repository or refer to the contact details provided in the repository’s README.
 
 Happy Converting!
+# Sponsor Our DOCX2HTML5 Converter
+
+At Latest2All, we are dedicated to providing innovative, high-quality tools—like our DOCX to Responsive HTML Converter—that streamline your document conversion process. If you find our service valuable, you can help us keep it free and continuously improve it by supporting our work through purchasing our e-book:
+
+**[Database Management Using AI: A Comprehensive Guide by A Purushotham Reddy](https://books.google.co.in/books?id=gBYrEQAAQBAJ&printsec=frontcover&dq=database+management+using+ai&hl=en&newbks=1&newbks_redir=0&sa=X&redir_esc=y#v=onepage&q=database%20management%20using%20ai&f=false)**
+
+## Why Sponsor Us?
+
+- **Sustainability:** Your purchase helps fund the ongoing development and maintenance of our DOCX2HTML5 Converter, ensuring that we continue to offer a fast, secure, and free tool for everyone.
+- **Future Enhancements:** Funds from e-book sales will be reinvested into adding new features and improving the converter, further enhancing its performance and user experience.
+- **Community Support:** By supporting our project, you contribute to an open-source initiative that benefits developers and digital creators worldwide.
+
+## About the E-Book
+
+*Database Management Using AI: A Comprehensive Guide* provides an in-depth look at modern database management techniques powered by artificial intelligence. Whether you’re new to the field or a seasoned professional, this e-book covers essential concepts, best practices, and practical examples to help you leverage AI for efficient database management.
+
+## How to Support
+
+If you appreciate the convenience and innovation of our DOCX to Responsive HTML Converter, please consider purchasing the e-book to sponsor our work. Your support is invaluable in helping us keep our projects sustainable and continuously improve our services.
+
+Thank you for your support!
+
+---
